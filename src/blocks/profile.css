@@ -46,10 +46,7 @@
   border-radius: 8px;
 }
 
-.profile__avatar-btn::after{
-  content: "Edit Avatar";
-    
-}
+
 
 .profile__avatar {
   height: 190px;

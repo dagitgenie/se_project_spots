@@ -217,6 +217,16 @@
 }
 
 @media screen and (max-width: 480px) {
+  .modal {
+    padding: 10px;
+  }
+
+  .modal__container {
+    max-width: 300px;
+    padding: 22px 12px;
+    width: 100%;
+  }
+
   .modal__submit-btn {
     max-width: none;
   }

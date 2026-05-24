@@ -74,7 +74,12 @@ const setEventListeners = (formEl, config) => {
 };
 
 export const enableValidation = (config) => {
-  const formList = document.querySelectorAll(config.formSelector);
+  const formList = Array.from(
+    document.querySelectorAll(config.formSelector),
+  ).filter((formEl) => {
+    return !formEl.classList.contains("modal__form_no-validation");
+  });
+
   formList.forEach((formEl) => {
     setEventListeners(formEl, config);
   });
