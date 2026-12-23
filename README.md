@@ -1,24 +1,23 @@
-# Project 3: Spots
+# Spots
 
-### Overview
+Spots is a responsive, client-side profile and photo-card interface built with HTML, CSS and JavaScript.
 
-- Project Description
-- Technologies and techniques used
-- Images
+[Live demo](https://dagitgenie.github.io/se_project_spots/)
 
-**Project Description**
-This project is a responsive design for user profiles. Profiles can be viewed, edited, and updated for new post.
+![Spots profile and photo cards](images/spots-preview.png)
 
-**Technologies and techniques used**
-Some features of this project includes hover effects and responsive deisgn for desktop and mobile.
+## Features
 
-- [Link to the project on Figma](https://www.figma.com/file/BBNm2bC3lj8QQMHlnqRsga/Sprint-3-Project-%E2%80%94-Spots?type=design&node-id=2%3A60&mode=design&t=afgNFybdorZO6cQo-1)
+Edit a profile name and description, add cards by image URL, preview images, toggle likes and delete cards. Forms are validated; modals can be dismissed with Escape or an overlay click. The layout adapts to desktop and mobile screens and uses BEM-style CSS organization.
 
-**Images**
-This project contains several photos of landscapes users can select to like within the profiles.
+Changes are held in the browser for the current page session and reset on reload; this repository does not provide backend persistence.
 
-**Project Deployment Link**
-https://dagitgenie.github.io/se_project_spots/
+## Run locally
 
-**Project Pitch Link**
-https://drive.google.com/file/d/1dfTm94DJj3Gs_dUdSGiVgHAyvQJBhojX/view?usp=sharing
+Clone the repository with `git clone https://github.com/dagitgenie/se_project_spots.git`, then open `index.html` in a browser. No package installation or build step is defined. An internet connection is needed for the sample card images.
+
+Styles are organized in `blocks/` and `pages/`, interaction code is in `scripts/`, and assets are in `images/` and `vendor/`.
+
+## Testing
+
+No automated test command is defined. Manually check the responsive layout, forms, cards and modals in desktop and mobile browsers.
